@@ -1,2 +1,1 @@
-print('fisier1 - master')
-print('fisier1 - devel')
+print('branch master - modificare 1')
